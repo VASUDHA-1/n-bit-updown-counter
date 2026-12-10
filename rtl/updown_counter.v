@@ -5,7 +5,7 @@ module updown_counter #(parameter N = 4)(
     output reg [N-1:0] count
 );
 
-always @(posedge clk or posedge reset)
+    always @(posedge clk or posedge reset)
 begin
     if (reset)
         count <= 0;
